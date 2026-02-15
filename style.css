@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding-top: 100px;
+}
+
+.tagline {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+#weather-display {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 12px;
+    width: 320px;
+    margin: auto;
+}
+
+.loading {
+    font-style: italic;
+}
+
+img {
+    margin-top: 10px;
+}
